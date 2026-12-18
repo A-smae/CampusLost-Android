@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F8"
+    android:fillViewport="true"
+    tools:context=".MainActivity">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="22dp"
+        android:paddingEnd="22dp"
+        android:paddingTop="28dp"
+        android:paddingBottom="30dp">
+
+
+        <!-- =============================== -->
+        <!-- EN-TÊTE -->
+        <!-- =============================== -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Campus Lost"
+            android:textColor="#15172B"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="Objets perdus &amp; trouvés sur le campus"
+            android:textColor="#777986"
+            android:textSize="15sp" />
+
+
+
+        <!-- =============================== -->
+        <!-- CARTE PRINCIPALE -->
+        <!-- =============================== -->
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="210dp"
+            android:layout_marginTop="25dp"
+            app:cardBackgroundColor="#E8E5FF"
+            app:cardCornerRadius="28dp"
+            app:cardElevation="0dp">
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                android:padding="20dp">
+
+
+                <!-- Texte de la carte -->
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="center_vertical"
+                    android:orientation="vertical">
+
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Un objet perdu ?"
+                        android:textColor="#25233C"
+                        android:textSize="22sp"
+                        android:textStyle="bold" />
+
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:lineSpacingExtra="3dp"
+                        android:text="Ajoutez-le ou consultez les objets signalés sur le campus."
+                        android:textColor="#68657B"
+                        android:textSize="14sp" />
+
+                </LinearLayout>
+
+
+                <!-- Illustration Icons8 -->
+
+                <ImageView
+                    android:layout_width="130dp"
+                    android:layout_height="match_parent"
+                    android:adjustViewBounds="true"
+                    android:contentDescription="Illustration objets perdus"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/hero_lost_items" />
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+
+
+        <!-- =============================== -->
+        <!-- TITRE ACTIONS -->
+        <!-- =============================== -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:text="Actions rapides"
+            android:textColor="#15172B"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+
+
+        <!-- =============================== -->
+        <!-- AJOUTER + RECHERCHER -->
+        <!-- =============================== -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="145dp"
+            android:layout_marginTop="15dp"
+            android:orientation="horizontal">
+
+
+            <!-- AJOUTER -->
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAjouter"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="7dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="Ajouter\nun objet"
+                android:textAllCaps="false"
+                android:textColor="#25302D"
+                android:textSize="16sp"
+                app:backgroundTint="#BFE9DA"
+                app:cornerRadius="24dp"
+                app:icon="@drawable/ic_add_item"
+                app:iconGravity="textTop"
+                app:iconPadding="12dp"
+                app:iconSize="42dp"
+                app:iconTint="@null" />
+
+
+            <!-- RECHERCHER -->
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnRechercher"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_marginStart="7dp"
+                android:layout_weight="1"
+                android:gravity="center"
+                android:text="Rechercher\nun objet"
+                android:textAllCaps="false"
+                android:textColor="#343052"
+                android:textSize="16sp"
+                app:backgroundTint="#D9D2FF"
+                app:cornerRadius="24dp"
+                app:icon="@drawable/ic_search_item"
+                app:iconGravity="textTop"
+                app:iconPadding="12dp"
+                app:iconSize="42dp"
+                app:iconTint="@null" />
+
+        </LinearLayout>
+
+
+
+        <!-- =============================== -->
+        <!-- JSON -->
+        <!-- =============================== -->
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnJson"
+            android:layout_width="match_parent"
+            android:layout_height="100dp"
+            android:layout_marginTop="15dp"
+            android:gravity="center_vertical"
+            android:paddingStart="25dp"
+            android:paddingEnd="25dp"
+            android:text="Exporter les données en JSON"
+            android:textAllCaps="false"
+            android:textColor="#473A27"
+            android:textSize="16sp"
+            app:backgroundTint="#FFE0A8"
+            app:cornerRadius="24dp"
+            app:icon="@drawable/ic_json_file"
+            app:iconGravity="textStart"
+            app:iconPadding="18dp"
+            app:iconSize="42dp"
+            app:iconTint="@null" />
+
+
+
+        <!-- =============================== -->
+        <!-- PETITE CARTE D'INFORMATION -->
+        <!-- =============================== -->
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="22dp"
+            app:cardElevation="0dp"
+            app:strokeColor="#ECECF2"
+            app:strokeWidth="1dp">
+
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Comment ça marche ?"
+                    android:textColor="#15172B"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="7dp"
+                    android:lineSpacingExtra="3dp"
+                    android:text="Signalez un objet perdu ou trouvé, puis recherchez rapidement les objets enregistrés."
+                    android:textColor="#777986"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+
+    </LinearLayout>
+
+</ScrollView>

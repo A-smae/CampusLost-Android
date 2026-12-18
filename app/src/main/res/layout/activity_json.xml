@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F6F4FC"
+    android:paddingStart="22dp"
+    android:paddingEnd="22dp"
+    android:paddingTop="28dp"
+    android:paddingBottom="20dp"
+    tools:context=".JsonActivity">
+
+
+    <!-- TITRE -->
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Exporter les données"
+        android:textColor="#1F1B2D"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="Transformez vos objets enregistrés au format JSON"
+        android:textColor="#7D758C"
+        android:textSize="14sp" />
+
+
+
+    <!-- CARTE VIOLETTE -->
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="115dp"
+        android:layout_marginTop="22dp"
+        app:cardBackgroundColor="#E8E1FF"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="0dp">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="18dp">
+
+
+            <ImageView
+                android:layout_width="58dp"
+                android:layout_height="58dp"
+                android:contentDescription="JSON"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_json_file" />
+
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="15dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Export JSON"
+                    android:textColor="#4B3F72"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Consultez puis sauvegardez vos données"
+                    android:textColor="#746B89"
+                    android:textSize="13sp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+
+
+    <!-- ACTIONS -->
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:text="Actions"
+        android:textColor="#1F1B2D"
+        android:textSize="19sp"
+        android:textStyle="bold" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:layout_marginTop="12dp"
+        android:orientation="horizontal">
+
+
+        <!-- GENERER -->
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnGenererJson"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="7dp"
+            android:layout_weight="1"
+            android:text="Générer"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:backgroundTint="#8069D8"
+            app:cornerRadius="18dp"
+            app:icon="@drawable/ic_generate"
+            app:iconGravity="textStart"
+            app:iconPadding="8dp"
+            app:iconSize="22dp"
+            app:iconTint="@null" />
+
+
+        <!-- EXPORTER -->
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnExporterJson"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="7dp"
+            android:layout_weight="1"
+            android:text="Exporter"
+            android:textAllCaps="false"
+            android:textColor="#4B3F72"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            app:backgroundTint="#DED6FF"
+            app:cornerRadius="18dp"
+            app:icon="@drawable/ic_download"
+            app:iconGravity="textStart"
+            app:iconPadding="8dp"
+            app:iconSize="22dp"
+            app:iconTint="@null" />
+
+    </LinearLayout>
+
+
+
+    <!-- TITRE JSON -->
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Aperçu JSON"
+            android:textColor="#1F1B2D"
+            android:textSize="19sp"
+            android:textStyle="bold" />
+
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=".json"
+            android:textColor="#8069D8"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+
+
+    <!-- CARTE JSON -->
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="12dp"
+        android:layout_weight="1"
+        app:cardBackgroundColor="#FFFFFF"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="0dp"
+        app:strokeColor="#E7E0F4"
+        app:strokeWidth="1dp">
+
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+
+
+            <TextView
+                android:id="@+id/tvJson"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="18dp"
+                android:text="Le JSON généré apparaîtra ici..."
+                android:textColor="#5D5668"
+                android:textIsSelectable="true"
+                android:textSize="14sp"
+                android:typeface="monospace" />
+
+        </ScrollView>
+
+    </com.google.android.material.card.MaterialCardView>
+
+
+</LinearLayout>
